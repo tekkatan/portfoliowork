@@ -1,0 +1,11 @@
+name: Ben Waters
+adress: Villageroad 23, 1234 village
+iban: NL32RABO0123456789
+hobby: Gardening
+
+Partner
+iban= NL32RABO0123456710
+year income= 39089
+
+He uses his laptop (1.118.32.0) to game and watch movies.
+Next to that he loves gardening and playing with his cat Pablo.
