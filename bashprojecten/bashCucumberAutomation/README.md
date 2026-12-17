@@ -1,5 +1,9 @@
 # Bash automation for Cucumber Feature
 
+Note:
+- If you are using any of my code, please add a link to me/my website/ or **this** github repo. Thumbs up for the supporting devs 
+
+
 ## General
 - This Bash script takes the template from api.feature.tpl,
   takes the values filled in the api.env environment variable
